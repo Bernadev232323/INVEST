@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080c14" />
+    <meta name="description" content="INVEST — acompanhamento pessoal de investimentos" />
+    <title>INVEST — Carteira</title>
+  </head>
+  <body>
+    <div id="root"><div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:#080c14;color:#f5f7f8;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif">A carregar INVEST…<br />Se esta mensagem não desaparecer, a ligação funciona mas o JavaScript da aplicação não carregou.</div></div>
+    <script>
+      window.addEventListener('error', function (event) {
+        var root = document.getElementById('root');
+        if (root && !root.querySelector('.app')) root.innerHTML = '<div style="padding:32px;color:#f5f7f8;background:#080c14;font:15px -apple-system,Arial,sans-serif">O INVEST encontrou um erro ao abrir.<br><br>' + String(event.message || 'Não foi possível carregar o JavaScript.') + '</div>';
+      });
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
